@@ -1,5 +1,8 @@
 # Wavetime II: Three-Dimensional ADM Dynamics, Multipole Weave Mitosis, Twisted-Torus Topology, Shared-Strand Nonlocality, and Cofinite-Tail Recovery
 
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25810956.svg)](https://doi.org/10.5281/zenodo.25810956)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25810761.svg)](https://doi.org/10.5281/zenodo.25810761)
+
 Companion archive for **Enrique Nelson** (2026), containing the 122-page single-column preprint PDF, canonical manuscript source, reproducible vector figures, self-contained arXiv LaTeX source, standalone Lean 4 (`v4.36.0`) formalization (`WavetimeP2`), and complete four-kernel verification records.
 
 ## Repository Contents
