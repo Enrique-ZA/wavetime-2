@@ -1,0 +1,38 @@
+{
+ "export": "wavetimep2.ndjson",
+ "export_bytes": 534574668,
+ "all_declarations": 65218,
+ "all_by_kind": {
+  "inductive": 1071,
+  "ctor": 1184,
+  "rec": 1073,
+  "def": 12317,
+  "thm": 49564,
+  "axiom": 3,
+  "quot": 4,
+  "opaque": 2
+ },
+ "declarations": 853,
+ "project_declarations": 853,
+ "project_public_declarations": 853,
+ "project_private_declarations": 0,
+ "project_theorems": 565,
+ "project_public_theorems": 565,
+ "project_private_theorems": 0,
+ "project_defs": 267,
+ "project_inductives": 4,
+ "project_ctors": 13,
+ "project_recs": 4,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "unsafe_or_partial": [],
+ "cited_declarations": 95,
+ "cited_unresolved": [
+  "WavetimeP2.lean"
+ ],
+ "sorry_axiom_present": false,
+ "native_decide_axiom_present": false
+}

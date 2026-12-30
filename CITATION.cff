@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "Wavetime II: Three-Dimensional ADM Dynamics, Multipole Weave Mitosis, Twisted-Torus Topology, Shared-Strand Nonlocality, and Cofinite-Tail Recovery"
+message: "If you use this preprint, Lean 4 formalization, or verification scripts, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: Enrique
+    family-names: Nelson
+    email: enriquenelson@proton.me
+    orcid: 'https://orcid.org/0009-0003-2916-2513'
+abstract: >-
+  Preprint PDF, reproducible vector figures, self-contained arXiv LaTeX source,
+  and four-kernel-verified Lean 4 formalization (10 core modules / 11 Lean
+  files including the root import module, 7,719 lines, 554 declarations: 296
+  public theorems/lemmas, 39 private helper lemmas, 215 public
+  definitions/structures/inductives, 4 private definitions, 243 #print axioms
+  checks, and 959 exported constants inside a 65,218-declaration transitive
+  closure verified across Lean 4.36.0, nanoda 0.4.32, con-leche --verified, and
+  con-ron --verified, with zero sorry and strictly standard axioms).
+keywords:
+  - Wavetime
+  - 3D ADM dynamics
+  - multipole weave mitosis
+  - Buchert backreaction
+  - heat kernel
+  - Ollivier-Ricci curvature
+  - twisted hexagonal 3-torus
+  - E5 monodromy
+  - integer CAR algebra
+  - shared-strand nonlocality
+  - Tsirelson bound
+  - Werner states
+  - cofinite-tail recovery
+  - Lean 4 formal verification
+license: MIT
+repository-code: "https://github.com/Enrique-ZA/wavetime-2"
+version: v1.0.0
+date-released: '2026-12-30'

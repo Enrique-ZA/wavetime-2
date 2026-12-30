@@ -1,0 +1,15 @@
+Sorry: nanoda exit=1 :: Error: export file declares unpermitted axiom "sorryAx"
+Sorry: con-leche exit=2 :: con-leche: declined (295 declarations checked, 1 skipped for tolerated axioms) (--verified): 1 via sorryAx; first skipped: negctl_sorry
+Sorry: con-ron exit=2 :: con-ron: declined (295 declarations checked, 1 skipped for tolerated axioms) (--verified): 1 via sorryAx; first skipped: negctl_sorry
+Native: nanoda exit=1 :: Error: export file declares unpermitted axiom "negctl_native._native.native_decide.ax_1_1"
+Native: con-leche exit=2 :: con-leche: not implemented yet: non-standard axiom (negctl_native._native.native_decide.ax_1_1) [at axiom negctl_native._native.native_decide.ax_1_1, fold posit
+Native: con-ron exit=2 :: con-ron: declined: non-standard axiom [at axiom negctl_native._native.native_decide.ax_1_1, fold position 64] (--verified) t=0.012s
+Axiom: nanoda exit=1 :: Error: export file declares unpermitted axiom "negctl_ax"
+Axiom: con-leche exit=2 :: con-leche: not implemented yet: non-standard axiom (negctl_ax) [at axiom negctl_ax, fold position 8] (--verified) t=0.0s
+Axiom: con-ron exit=2 :: con-ron: declined: non-standard axiom [at axiom negctl_ax, fold position 8] (--verified) t=0.006s
+Tamper: nanoda exit=0 :: Checked 38 declarations with no errors
+Tamper: con-leche exit=0 :: con-leche: accepted 23 declarations (--verified)
+Tamper: con-ron exit=0 :: con-ron: accepted 23 declarations (--verified)
+Tampered: nanoda exit=101 :: thread 'thread_0' (1285344) panicked at src/tc.rs:988:71:
+Tampered: con-leche exit=1 :: con-leche: invalid: type mismatch in theorem negctl_four [at theorem negctl_four, fold position 27] (--verified) t=0.0s
+Tampered: con-ron exit=1 :: con-ron: rejected: type mismatch in declaration [at thm negctl_four, fold position 27] (--verified) t=0.010s

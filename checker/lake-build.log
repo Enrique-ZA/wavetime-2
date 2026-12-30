@@ -1,0 +1,906 @@
+⚠ [18250/18272] Replayed WavetimeP2.Part01
+warning: WavetimeP2/Part01.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WavetimeP2/Part01.lean:69:18: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [delta3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part01.lean:142:31: Variable name `hHτ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hHτ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WavetimeP2/Part01.lean:349:2: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part01.lean:383:2: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part01.lean:421:6: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part01.lean:468:27: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: WavetimeP2/Part01.lean:566:0: 'WavetimeP2.tendsto_one_div_sq_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:567:0: 'WavetimeP2.conformalChristoffel3D_eq_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:568:0: 'WavetimeP2.conformalRicci3D_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:569:0: 'WavetimeP2.conformal3D_ricciScalar_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:570:0: 'WavetimeP2.curvedLaplacian3D_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:571:0: 'WavetimeP2.conformal3D_laplacian_tick_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:572:0: 'WavetimeP2.static_vacuum_residual_master_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:573:0: 'WavetimeP2.schwDDU_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:574:0: 'WavetimeP2.schw_laplace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:575:0: 'WavetimeP2.schwarzschild_from_two_harmonic_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:576:0: 'WavetimeP2.tickFromU_eq_massCost_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:577:0: 'WavetimeP2.mitosis_axis_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:578:0: 'WavetimeP2.mitosis_twoMonopole_dipole_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:579:0: 'WavetimeP2.mitosis_twoMonopole_quadrupole_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:580:0: 'WavetimeP2.mitosis_twoMonopole_dipole_vanishes_quadrupole_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: WavetimeP2/Part01.lean:581:0: 'WavetimeP2.mitosis_equator_quadrupole' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:582:0: 'WavetimeP2.dipole_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:583:0: 'WavetimeP2.conformallyFlat_dipole_noGo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:584:0: 'WavetimeP2.mitosisMid_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:585:0: 'WavetimeP2.mitosisMid_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part01.lean:586:0: 'WavetimeP2.conformallyFlat_mitosis_noGo' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18272] Ran WavetimeP2.Part01:irArts
+warning: WavetimeP2/Part01.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18272] Replayed WavetimeP2.Part02
+warning: WavetimeP2/Part02.lean:63:4: This simp argument is unused:
+  delta3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [metricKnormDiag, metricTraceDiag, shearNormDiag, tracelessDiag, Fin.sum_univ_three]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part02.lean:306:18: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [delta3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part02.lean:342:24: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: WavetimeP2/Part02.lean:335:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WavetimeP2/Part02.lean:335:22: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:342:20: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:342:24: Unused tactic linter: `first
+| (ext x; simp only [Pi.mul_apply]; ring)
+| ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:354:42: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: WavetimeP2/Part02.lean:364:24: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: WavetimeP2/Part02.lean:354:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WavetimeP2/Part02.lean:354:22: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:354:34: Unused tactic linter: `(ext x; ring)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:364:20: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:364:24: Unused tactic linter: `first
+| (ext x; simp only [Pi.mul_apply]; ring)
+| ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:459:45: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [HurwitzKernelBounds.f_int, mul_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part02.lean:466:53: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [HurwitzKernelBounds.f_int, sq_abs, mul_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part02.lean:623:38: This simp argument is unused:
+  add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.cast_add, Nat.cast_one, add_left_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part02.lean:623:48: This simp argument is unused:
+  add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.cast_add, Nat.cast_one, add_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part02.lean:623:63: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.cast_add, Nat.cast_one, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part02.lean:695:38: This simp argument is unused:
+  add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.cast_add, Nat.cast_one, add_left_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part02.lean:695:48: This simp argument is unused:
+  add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.cast_add, Nat.cast_one, add_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part02.lean:695:63: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.cast_add, Nat.cast_one, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part02.lean:1096:4: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:1341:4: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:1387:4: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:1442:4: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part02.lean:1469:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: WavetimeP2/Part02.lean:1472:0: 'WavetimeP2.adm_kinetic_multipole_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1474:0: 'WavetimeP2.adm_kinetic_multipole_split_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1475:0: 'WavetimeP2.shearNormDiag_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1476:0: 'WavetimeP2.monopoleKinetic_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1477:0: 'WavetimeP2.admLagrangian_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1478:0: 'WavetimeP2.adm_hamiltonian_from_tick_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1479:0: 'WavetimeP2.sum_by_parts_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1480:0: 'WavetimeP2.momVariation_eq_two_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1481:0: 'WavetimeP2.adm_momentum_from_shift_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1482:0: 'WavetimeP2.frw_friedmann_from_adm_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1483:0: 'WavetimeP2.frwLagrangian_hasDerivAt_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1484:0: 'WavetimeP2.frwLagrangian_hasDerivAt_adot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1485:0: 'WavetimeP2.frwLagrangian_euler_lagrange_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1486:0: 'WavetimeP2.frw_accel_from_euler_lagrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1487:0: 'WavetimeP2.ttH_trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1488:0: 'WavetimeP2.ttH_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1489:0: 'WavetimeP2.tt_kinetic_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1490:0: 'WavetimeP2.tt_gradient_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1491:0: 'WavetimeP2.tt_wave_action_from_adm_linearization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1492:0: 'WavetimeP2.summable_thetaGauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1493:0: 'WavetimeP2.summable_thetaWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1494:0: 'WavetimeP2.thetaGauss_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1495:0: 'WavetimeP2.thetaGauss_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1496:0: 'WavetimeP2.thetaWeighted_functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1497:0: 'WavetimeP2.thetaWeighted_eq_two_mul_tsum_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1498:0: 'WavetimeP2.heatZ3S3_spectral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1499:0: 'WavetimeP2.thetaGauss_eq_one_add_two_mul_tsum_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1500:0: 'WavetimeP2.thetaWeighted_le_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1501:0: 'WavetimeP2.thetaGauss_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1502:0: 'WavetimeP2.thetaGauss_le_one_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1503:0: 'WavetimeP2.tendsto_thetaGauss_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1504:0: 'WavetimeP2.thetaWeighted_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1505:0: 'WavetimeP2.tendsto_thetaWeighted_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1506:0: 'WavetimeP2.tendsto_div_r2_nhdsGT_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1507:0: 'WavetimeP2.tendsto_exp_div_r2_sub_one_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1508:0: 'WavetimeP2.thetaGauss_sub_one_le_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1509:0: 'WavetimeP2.tendsto_t_mul_thetaWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1510:0: 'WavetimeP2.tendsto_t2_mul_thetaWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1511:0: 'WavetimeP2.heatKernel_scaled_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1512:0: 'WavetimeP2.heatKernel3D_S3_seeley_dewitt_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part02.lean:1513:0: 'WavetimeP2.heatKernel3D_S3_seeley_dewitt_a0_a1' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18254/18272] Replayed WavetimeP2.Part03
+warning: WavetimeP2/Part03.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: WavetimeP2/Part03.lean:213:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: WavetimeP2/Part03.lean:234:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: WavetimeP2/Part03.lean:305:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: WavetimeP2/Part03.lean:305:6: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part03.lean:366:10: This simp argument is unused:
+  sqrt3_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sqrt6_sq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part03.lean:366:20: This simp argument is unused:
+  sqrt6_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sqrt3_sq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part03.lean:646:52: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tickPi, tickMu0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part03.lean:647:52: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tickPi, tickMu1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part03.lean:701:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WavetimeP2/Part03.lean:702:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WavetimeP2/Part03.lean:701:66: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part03.lean:702:27: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: WavetimeP2/Part03.lean:778:0: 'WavetimeP2.relativeTickCochain_invariant_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:779:0: 'WavetimeP2.relativeTickCochain_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:780:0: 'WavetimeP2.relativeTickTransport_cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:781:0: 'WavetimeP2.relativeTickTransport_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:782:0: 'WavetimeP2.relativeTickTransport_cycle_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:783:0: 'WavetimeP2.relativeTickTransport_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:784:0: 'WavetimeP2.ballVolume_S3_ricciScalar_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:785:0: 'WavetimeP2.ballVolume_H3_ricciScalar_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:786:0: 'WavetimeP2.symmetric_trace_traceless_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:787:0: 'WavetimeP2.symmetric3Basis_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:788:0: 'WavetimeP2.symmetric3Basis_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:789:0: 'WavetimeP2.cubicStarContact_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:790:0: 'WavetimeP2.cubicStarContact_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:791:0: 'WavetimeP2.hexStarContact_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:792:0: 'WavetimeP2.hexStarContact_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:793:0: 'WavetimeP2.finite_coupling_cost_ge_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:794:0: 'WavetimeP2.optimalCost_C6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:795:0: 'WavetimeP2.optimalCost_K3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:796:0: 'WavetimeP2.optimalCost_S2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:797:0: 'WavetimeP2.weaveCell_multipole_10modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:798:0: 'WavetimeP2.tickWeighted_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:799:0: 'WavetimeP2.optimalCost_tickK3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:800:0: 'WavetimeP2.tickK3Curvature_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:801:0: 'WavetimeP2.tickWeighted_K3_curvature_strict_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:802:0: 'WavetimeP2.tickWeighted_K3_curvature_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part03.lean:803:0: 'WavetimeP2.ollivierRicci_signed_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18255/18272] Ran WavetimeP2.Part03:irArts
+warning: WavetimeP2/Part03.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18272] Replayed WavetimeP2.Part04
+warning: WavetimeP2/Part04.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WavetimeP2/Part04.lean:142:46: Variable name `hmc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WavetimeP2/Part04.lean:153:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part04.lean:234:4: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: WavetimeP2/Part04.lean:534:0: 'WavetimeP2.cellFreeEnergy_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:535:0: 'WavetimeP2.cellFreeEnergy_unique_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:536:0: 'WavetimeP2.mitosis_threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:537:0: 'WavetimeP2.mitosisStep_below_crit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:538:0: 'WavetimeP2.mitosisStep_fixed_of_le_crit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:539:0: 'WavetimeP2.mitosis_lightSpeed_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:540:0: 'WavetimeP2.mitosis_chemicalPotential_eos_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:541:0: 'WavetimeP2.imperfect_containment_w_eff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:542:0: 'WavetimeP2.multipole_exterior_energy_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:543:0: 'WavetimeP2.mitosis_both_double_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:544:0: 'WavetimeP2.axial_vs_isotropic_mitosis_beats_quadrupole' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:545:0: 'WavetimeP2.axial_mitosis_reduces_quadrupole_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:546:0: 'WavetimeP2.buchert_backreaction_with_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part04.lean:547:0: 'WavetimeP2.buchert_shear_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18257/18272] Ran WavetimeP2.Part04:irArts
+warning: WavetimeP2/Part04.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18272] Replayed WavetimeP2.Part05
+warning: WavetimeP2/Part05.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: WavetimeP2/Part05.lean:330:0: 'WavetimeP2.branchG_uvFloored_matches_schwarzschild_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:331:0: 'WavetimeP2.branchG_uvFloored_pos_everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:332:0: 'WavetimeP2.branchG_uvFloored_horizon_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:333:0: 'WavetimeP2.branchG_uvFloored_exterior_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:334:0: 'WavetimeP2.branchG_uvFloored_numeric_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:335:0: 'WavetimeP2.tidalH_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:336:0: 'WavetimeP2.tidalH_deriv_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:337:0: 'WavetimeP2.tidalH_solves_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:338:0: 'WavetimeP2.tidalMatchingDet_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:339:0: 'WavetimeP2.tidal_matching_2x2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:340:0: 'WavetimeP2.tidalLoveNumber_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:341:0: 'WavetimeP2.tidal_love_number_zero_vs_uv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:342:0: 'WavetimeP2.multipoleAveragePowerSpectrum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:343:0: 'WavetimeP2.birefringence_anisotropic_multipole_tracking' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part05.lean:344:0: 'WavetimeP2.jacobson_clausius_raychaudhuri_einstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18259/18272] Ran WavetimeP2.Part05:irArts
+warning: WavetimeP2/Part05.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18272] Replayed WavetimeP2.Part06
+warning: WavetimeP2/Part06.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WavetimeP2/Part06.lean:20:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:31:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:32:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:34:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:46:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:48:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:51:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:53:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:58:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:71:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:71:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:79:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:79:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:92:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:92:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:100:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:100:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:113:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:113:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:121:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:121:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:128:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:155:36: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part06.lean:155:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WavetimeP2/Part06.lean:155:47: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part06.lean:167:36: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part06.lean:167:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WavetimeP2/Part06.lean:167:47: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part06.lean:178:34: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part06.lean:199:34: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part06.lean:215:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part06.lean:227:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:239:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part06.lean:252:19: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: WavetimeP2/Part06.lean:301:0: 'WavetimeP2.filter_lt_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:302:0: 'WavetimeP2.carSign_insert_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:303:0: 'WavetimeP2.carSign_erase_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:304:0: 'WavetimeP2.carSign_erase_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:305:0: 'WavetimeP2.carSign_insert_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:306:0: 'WavetimeP2.carSign_erase_insert_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:307:0: 'WavetimeP2.carSign_erase_insert_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:308:0: 'WavetimeP2.L_anticomm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:309:0: 'WavetimeP2.D_anticomm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:310:0: 'WavetimeP2.CAR_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:311:0: 'WavetimeP2.L_pauli' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:312:0: 'WavetimeP2.D_pauli' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:313:0: 'WavetimeP2.pauli_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part06.lean:314:0: 'WavetimeP2.integer_CAR_exterior_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18261/18272] Ran WavetimeP2.Part06:irArts
+warning: WavetimeP2/Part06.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18272] Replayed WavetimeP2.Part07
+warning: WavetimeP2/Part07.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WavetimeP2/Part07.lean:191:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part07.lean:192:42: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: WavetimeP2/Part07.lean:210:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part07.lean:329:26: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.sub_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part07.lean:444:42: This simp argument is unused:
+  sqrt3_pow4'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sqrt3_sq', sqrt3_cube', sqrt3_pow5', sqrt3_pow6']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part07.lean:444:55: This simp argument is unused:
+  sqrt3_pow5'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sqrt3_sq', sqrt3_cube', sqrt3_pow4', sqrt3_pow6']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part07.lean:444:68: This simp argument is unused:
+  sqrt3_pow6'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sqrt3_sq', sqrt3_cube', sqrt3_pow4', sqrt3_pow5']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: WavetimeP2/Part07.lean:566:0: 'WavetimeP2.closedWeaveLaplacian_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:567:0: 'WavetimeP2.closedWinding_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:568:0: 'WavetimeP2.pos_charge_neutral_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:569:0: 'WavetimeP2.pos_charge_neutral_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:570:0: 'WavetimeP2.pos_charge_chain_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:571:0: 'WavetimeP2.pos_charge_chain_neutral_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:572:0: 'WavetimeP2.closedFlatMatterMustExpand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:573:0: 'WavetimeP2.cyclotomic_twist_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:574:0: 'WavetimeP2.cyclotomic_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:575:0: 'WavetimeP2.monodromy_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:576:0: 'WavetimeP2.monodromy_determinants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:577:0: 'WavetimeP2.flatTorus_singleCycle_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:578:0: 'WavetimeP2.flatTorus_chiral_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:579:0: 'WavetimeP2.flatTorus_unique_torsionFree_monodromy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:580:0: 'WavetimeP2.sl2_det_sub_one_eq_two_sub_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:581:0: 'WavetimeP2.flatTorus_det_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:582:0: 'WavetimeP2.flatTorus_hexCompatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:583:0: 'WavetimeP2.flatTorus_chiral_hex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:584:0: 'WavetimeP2.flatTorus_unique_E5_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:585:0: 'WavetimeP2.R_E5_sub_one_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:586:0: 'WavetimeP2.R_E4_sub_one_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part07.lean:587:0: 'WavetimeP2.weaveShape_survivors' does not depend on any axioms
+info: WavetimeP2/Part07.lean:588:0: 'WavetimeP2.weaveShape_unique_torsionFree' does not depend on any axioms
+info: WavetimeP2/Part07.lean:589:0: 'WavetimeP2.weaveShape_report' does not depend on any axioms
+info: WavetimeP2/Part07.lean:590:0: 'WavetimeP2.weaveShape_flat_table_matches_monodromy' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18263/18272] Ran WavetimeP2.Part07:irArts
+warning: WavetimeP2/Part07.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18272] Replayed WavetimeP2.Part08
+warning: WavetimeP2/Part08.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WavetimeP2/Part08.lean:56:29: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: WavetimeP2/Part08.lean:155:27: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [abPoint, rot120]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part08.lean:354:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WavetimeP2/Part08.lean:370:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: WavetimeP2/Part08.lean:378:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part08.lean:394:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WavetimeP2/Part08.lean:420:0: Definition `normSq3_nonneg` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: WavetimeP2/Part08.lean:453:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WavetimeP2/Part08.lean:453:20: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:462:28: This simp argument is unused:
+  stdBasis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dKpart, cross3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part08.lean:489:28: This simp argument is unused:
+  stdBasis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dKpart, cross3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part08.lean:516:28: This simp argument is unused:
+  stdBasis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dKpart, cross3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part08.lean:463:6: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:470:6: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:477:6: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:484:6: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:490:6: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:497:6: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:504:6: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:511:6: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:517:6: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:527:6: Unused tactic linter: there are no goals left for `try ring_nf`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:533:6: Unused tactic linter: there are no goals left for `try ring_nf`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:539:6: Unused tactic linter: there are no goals left for `try ring_nf`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:568:4: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WavetimeP2/Part08.lean:686:14: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part08.lean:793:5: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WavetimeP2/Part08.lean:800:39: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WavetimeP2/Part08.lean:810:47: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: WavetimeP2/Part08.lean:847:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: WavetimeP2/Part08.lean:850:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: WavetimeP2/Part08.lean:920:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: WavetimeP2/Part08.lean:972:38: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: WavetimeP2/Part08.lean:1070:0: 'WavetimeP2.bianchiILagrangian_hasDerivAt_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1071:0: 'WavetimeP2.bianchiILagrangian_hasDerivAt_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: WavetimeP2/Part08.lean:1089:33: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [normSq3, Function.update]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/Part08.lean:1094:33: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [normSq3, Function.update]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: WavetimeP2/Part08.lean:1193:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: WavetimeP2/Part08.lean:1200:0: 'WavetimeP2.discrete_harmonic_bridge_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1201:0: 'WavetimeP2.discrete_harmonic_bridge_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1202:0: 'WavetimeP2.bowenYorkK_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1203:0: 'WavetimeP2.bowenYorkK_traceless' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1204:0: 'WavetimeP2.bowenYorkK_divergence_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1205:0: 'WavetimeP2.bianchiI_kasner_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1206:0: 'WavetimeP2.bianchiI_EL_iff_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1207:0: 'WavetimeP2.bianchiI_shear_evolution_from_euler_lagrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1208:0: 'WavetimeP2.R_E5_preserves_hexNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1209:0: 'WavetimeP2.R_E5_orbit_eq_basalSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1210:0: 'WavetimeP2.abMesh_63_screw_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1211:0: 'WavetimeP2.abMesh_e4_preserves_A_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1212:0: 'WavetimeP2.E5_mode_selection_mod6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1213:0: 'WavetimeP2.E4_mode_selection_mod3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1214:0: 'WavetimeP2.signed_winding_dipole_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1215:0: 'WavetimeP2.routing_budget_eq_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1216:0: 'WavetimeP2.ep_mpl_star_flux_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1217:0: 'WavetimeP2.mitosisVolume_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1218:0: 'WavetimeP2.mitosis_iterated_halts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part08.lean:1219:0: 'WavetimeP2.mitosis_iterated_speed_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18265/18272] Ran WavetimeP2.Part08:irArts
+warning: WavetimeP2/Part08.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18272] Replayed WavetimeP2.TailRecovery
+warning: WavetimeP2/TailRecovery.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WavetimeP2/TailRecovery.lean:427:12: This simp argument is unused:
+  W
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hsqrt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/TailRecovery.lean:427:15: This simp argument is unused:
+  hsqrt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WavetimeP2/TailRecovery.lean:457:5: Variable name `hr0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WavetimeP2/TailRecovery.lean:457:26: Variable name `hr1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WavetimeP2/TailRecovery.lean:458:5: Variable name `hrinj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hrinj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: WavetimeP2/TailRecovery.lean:975:0: 'WavetimeP2.canonicalCode_erased_by_finite_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:976:0: 'WavetimeP2.canonicalCode_not_cofinite_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:977:0: 'WavetimeP2.expTailCode_summable_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:978:0: 'WavetimeP2.expTailCode_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:979:0: 'WavetimeP2.cauchyGram_quadForm_eq_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:980:0: 'WavetimeP2.cauchyGram_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:981:0: 'WavetimeP2.cauchyGram_mulVec_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:982:0: 'WavetimeP2.cauchyGram_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:983:0: 'WavetimeP2.cauchyGram_det_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:984:0: 'WavetimeP2.cauchyGram_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:985:0: 'WavetimeP2.cauchyGram_posDef_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:986:0: 'WavetimeP2.lowdinMatrix_orthonormal_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:987:0: 'WavetimeP2.lowdinMatrix_det_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:988:0: 'WavetimeP2.tailIsometricCode_cofinite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:989:0: 'WavetimeP2.tailIsometricCode_cofinite_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:990:0: 'WavetimeP2.expTailCode_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:991:0: 'WavetimeP2.shiftedVandermonde_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:992:0: 'WavetimeP2.shiftedVandermonde_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:993:0: 'WavetimeP2.expTail_cofinite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:994:0: 'WavetimeP2.expTail_cofinite_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:995:0: 'WavetimeP2.mixedCode_cofinite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:996:0: 'WavetimeP2.mixedCode_cofinite_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:997:0: 'WavetimeP2.tailIsometricCode2_cofinite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/TailRecovery.lean:998:0: 'WavetimeP2.tailIsometricCode2_cofinite_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18267/18272] Ran WavetimeP2.TailRecovery:irArts
+warning: WavetimeP2/TailRecovery.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18272] Replayed WavetimeP2.Part09
+warning: WavetimeP2/Part09.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WavetimeP2/Part09.lean:57:43: Variable name `D` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _D
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: WavetimeP2/Part09.lean:522:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: WavetimeP2/Part09.lean:746:0: 'WavetimeP2.sharedStrand_zeroTick_update' depends on axioms: [propext, Quot.sound]
+info: WavetimeP2/Part09.lean:747:0: 'WavetimeP2.sharedStrand_distance_independent' depends on axioms: [propext, Quot.sound]
+info: WavetimeP2/Part09.lean:748:0: 'WavetimeP2.sharedStrand_incompat_with_zeroTick_local' depends on axioms: [propext, Quot.sound]
+info: WavetimeP2/Part09.lean:749:0: 'WavetimeP2.productState_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:750:0: 'WavetimeP2.singlet_not_productState' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:751:0: 'WavetimeP2.strandProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:752:0: 'WavetimeP2.strandProb_sum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:753:0: 'WavetimeP2.strandCorr_eq_neg_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:754:0: 'WavetimeP2.strandProb_matched_anticorrelated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:755:0: 'WavetimeP2.strand_no_signaling_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:756:0: 'WavetimeP2.strand_no_signaling_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:757:0: 'WavetimeP2.chsh_det_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:758:0: 'WavetimeP2.chsh_lhv_mixture_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:759:0: 'WavetimeP2.chsh_strand_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:760:0: 'WavetimeP2.chsh_strand_violates_bell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:761:0: 'WavetimeP2.strand_not_lhv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:762:0: 'WavetimeP2.chsh_strand_tsirelson_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:763:0: 'WavetimeP2.wavetime_propagation_vs_strand_nonlocality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:764:0: 'WavetimeP2.doubleSlit_from_strand_superposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:765:0: 'WavetimeP2.doubleSlitProb_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:766:0: 'WavetimeP2.doubleSlit_visibility_eq_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:767:0: 'WavetimeP2.englert_visibility_distinguishability_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:768:0: 'WavetimeP2.doubleSlit_wave_vs_particle_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:769:0: 'WavetimeP2.delayedChoice_eraser_fringe_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:770:0: 'WavetimeP2.delayedChoice_unconditional_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:771:0: 'WavetimeP2.wavetime_doubleSlit_eraser_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:772:0: 'WavetimeP2.wernerProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:773:0: 'WavetimeP2.wernerProb_sum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:774:0: 'WavetimeP2.werner_no_signaling_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:775:0: 'WavetimeP2.werner_no_signaling_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:776:0: 'WavetimeP2.wernerCorr_eq_neg_mul_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:777:0: 'WavetimeP2.werner_chsh_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:778:0: 'WavetimeP2.werner_violates_bell_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:779:0: 'WavetimeP2.werner_chsh_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:780:0: 'WavetimeP2.werner_tsirelson_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:781:0: 'WavetimeP2.werner_chsh_no_violation_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:782:0: 'WavetimeP2.werner_chsh_violable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:783:0: 'WavetimeP2.werner_swapping_hensen_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:784:0: 'WavetimeP2.reducedBloch_purity_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:785:0: 'WavetimeP2.productState_reducedBloch_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WavetimeP2/Part09.lean:786:0: 'WavetimeP2.singlet_reducedBloch_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18269/18272] Ran WavetimeP2.Part09:irArts
+warning: WavetimeP2/Part09.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18272 jobs).

@@ -1,0 +1,23 @@
+con-ron --verified
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: parse done: 62987 fold records — 62979 declarations after the 8 built-in prelude records (8 stream copies of prelude records dropped) t=7.238s (parse 7.238s)
+con-ron: install 0/62987 basis t=7.238s
+con-ron: install 10000/62987 thm Bool.forall_bool' t=14.471s
+con-ron: install 20000/62987 thm _private.Mathlib.Algebra.Ring.Subsemiring.Defs.0.natCast_mem._simp_1_2 t=19.427s
+con-ron: install 30000/62987 thm Real.sin_add_pi t=24.624s
+con-ron: install 40000/62987 thm Function.LeftInverse.preimage_preimage t=29.457s
+con-ron: install 50000/62987 thm _private.Mathlib.Topology.UniformSpace.UniformEmbedding.0.IsUniformInducing.mk'._simp_1_2 t=34.699s
+con-ron: install 60000/62987 thm _private.Mathlib.RingTheory.FiniteType.0.Algebra.FiniteType.of_surjective._simp_1_2 t=42.394s
+con-ron: install done: 62987/62987 declarations installed, 61898 checks pending t=45.096s (install 37.858s)
+con-ron: check 10000/61898 theorem iInf_of_isEmpty t=48.666s
+con-ron: check 20000/61898 definition Seminorm.ofSMulLE t=54.095s
+con-ron: check 30000/61898 theorem Submodule.map_injective_of_injective t=64.284s
+con-ron: check 40000/61898 theorem Set.preimage_add_left_singleton t=70.506s
+con-ron: check 50000/61898 definition ContinuousMap.module t=78.361s
+con-ron: check 60000/61898 theorem _private.Mathlib.LinearAlgebra.Span.Basic.0.Submodule.iSup_toAddSubmonoid._simp_1_1 t=95.625s
+con-ron: check done: 61898/61898 t=100.878s (check 55.782s)
+con-ron: done: parse 7.238s, install 37.858s, check 55.782s, 6 workers t=100.878s
+con-ron: accepted 62957 declarations (--verified)
+con-ron: environment: 66263 constants from 62987 fold records (8 built-in prelude records, 8 stream copies of them dropped)
+wall 101.85 s, max RSS 1640288 KiB
+exit=0

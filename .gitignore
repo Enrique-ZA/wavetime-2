@@ -1,0 +1,15 @@
+lean/.lake/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.trace
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.swp
+*~
+.DS_Store
+!checker/*.log
